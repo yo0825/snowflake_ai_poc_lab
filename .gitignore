@@ -1,0 +1,6 @@
+.env
+.env.*
+*.pem
+*.p8
+*.key
+results/private/
