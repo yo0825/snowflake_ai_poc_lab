@@ -1,0 +1,6 @@
+case_id,expected_premium,expected_paid,actual_premium,actual_paid,status,elapsed_ms,credits
+A,200,60,,,NOT_RUN,,
+B,500,90,,,NOT_RUN,,
+ALL,700,150,,,NOT_RUN,,
+IMPORT_A,200,60,,,NOT_RUN,,
+IMPORT_B,500,90,,,NOT_RUN,,
